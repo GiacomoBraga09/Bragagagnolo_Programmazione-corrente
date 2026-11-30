@@ -1,3 +1,4 @@
+# esercizio_wait_exit
 # ES03.3 - Somma o prodotto con fork e wait
 import os
 import sys
