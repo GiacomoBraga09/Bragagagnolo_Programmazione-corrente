@@ -1,3 +1,4 @@
+# esercizio_exec_somma
 # ES04.3 - Exec: esercizio_exec_somma.py
 import sys
 
