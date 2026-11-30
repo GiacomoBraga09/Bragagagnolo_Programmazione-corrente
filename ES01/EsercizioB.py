@@ -1,3 +1,4 @@
+# ES01.6 - Esercizio B: EsercizioB.py
 import os
 
 def main():
