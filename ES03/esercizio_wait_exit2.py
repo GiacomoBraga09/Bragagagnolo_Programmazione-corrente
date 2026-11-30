@@ -1,3 +1,4 @@
+# esercizio_wait_exit2
 # ES03.4 - Calcolo parallelo con due processi figli
 import os
 import sys
