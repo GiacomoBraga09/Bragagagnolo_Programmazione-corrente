@@ -1,3 +1,3 @@
-# ES04
+# ES04 - Exec
 
-Esercizi sulla system call exec.
+Esercizi sulla famiglia di system call exec, in C e in Python.
