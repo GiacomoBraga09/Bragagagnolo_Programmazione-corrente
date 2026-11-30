@@ -1,3 +1,3 @@
-# ES02
+# ES02 - Git
 
-Esercizio Git e GitHub.
+Programma Hello World gestito con Git e pubblicato su GitHub.
