@@ -1,3 +1,3 @@
-# ES01
+# ES01 - Fork
 
-Esercizi sulla system call fork.
+Esercizi sulla creazione di processi figli con la system call fork, in C e in Python.
